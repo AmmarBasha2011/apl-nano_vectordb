@@ -1,20 +1,20 @@
 {
-  "name": "nano_vectordb",
-  "package": "nano-vectordb",
-  "version": "1.0.0",
-  "title": "مكتبة nano_vectordb — مكتبة nano_vectordb للغة APL للغة APL",
-  "description": "مكتبة nano_vectordb للغة APL. كلمات عربية للغة APL تلف حزمة nano_vectordb.",
-  "entry": "nano_vectordb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nano-vectordb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nano_vectordb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nano_vectordb"
+ "name": "nano_vectordb",
+ "package": "nano-vectordb",
+ "version": "1.0.0",
+ "title": "مكتبة nano_vectordb للغة APL",
+ "description": "مكتبة nano_vectordb للغة APL. كلمات عربية للغة APL تلف حزمة nano_vectordb.",
+ "entry": "nano_vectordb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nano-vectordb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nano_vectordb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nano_vectordb"
 }
